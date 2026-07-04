@@ -1,6 +1,6 @@
-# Java_UFABC
+# BCC_UFABC
 
-Material de Java produzido nas aulas de Ciências da Computação na Universidade Federal do ABC - Campos de Santo André
+Material de Java, Python e C++ produzido nas aulas de Ciências da Computação na Universidade Federal do ABC - Campos de Santo André
 
 ## Códigos
 
@@ -8,5 +8,14 @@ Material de Java produzido nas aulas de Ciências da Computação na Universidad
 
 ## Exercícios
 
-#### Hello!
+#### Nada
+A primeira coisa que se deve fazer em toda linguagem, um código que funcione, só isso.
+
+#### Hello
 Imprimindo "Hello!" no console.
+
+#### Variáveis
+Um programa que declare 5 variáveis de tipos e com valores iniciais distintos.
+
+#### Eco
+Um programa de computador que receba um número inteiro via teclado e o ecoe na tela.
